@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"$env:LOCALAPPDATA\\\\Programs\\\\Python\\\\Launcher\\\\py.exe\" -m venv c:\\\\Users\\\\bsong\\\\Documents\\\\1_github\\\\a_dashboard_plotly_crossfilter\\\\backend\\\\.venv; if \\($?\\) { & c:\\\\Users\\\\bsong\\\\Documents\\\\1_github\\\\a_dashboard_plotly_crossfilter\\\\backend\\\\.venv\\\\Scripts\\\\pip.exe install -q -r c:\\\\Users\\\\bsong\\\\Documents\\\\1_github\\\\a_dashboard_plotly_crossfilter\\\\backend\\\\requirements.txt })",
+      "Bash(curl -sL -o \"c:/Users/bsong/Documents/1_github/a_dashboard_plotly_crossfilter/frontend/src/assets/countries.json\" \"https://raw.githubusercontent.com/vasturiano/globe.gl/master/example/datasets/ne_110m_admin_0_countries.geojson\")",
+      "PowerShell(& \"$env:LOCALAPPDATA\\\\Programs\\\\Python\\\\Launcher\\\\py.exe\" -c \"import json; p='c:/Users/bsong/Documents/1_github/a_dashboard_plotly_crossfilter/frontend/src/assets/countries.json'; d=json.load\\(open\\(p,encoding='utf-8'\\)\\); d['features']=[{'type':'Feature','properties':{},'geometry':f['geometry']} for f in d['features']]; json.dump\\(d,open\\(p,'w',encoding='utf-8'\\),separators=\\(',',':'\\)\\); import os; print\\('new size:', os.path.getsize\\(p\\)\\)\")",
+      "Bash(curl -s -o /dev/null -w \"frontend %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"api %{http_code}\\\\n\" http://localhost:5173/api/orders)",
+      "PowerShell($scratch = \"C:\\\\Users\\\\bsong\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-bsong-Documents-1-github-a-dashboard-plotly-crossfilter\\\\59ebbd42-e338-49b6-9081-79b0f00ddecd\\\\scratchpad\"; & \"$env:LOCALAPPDATA\\\\Programs\\\\Python\\\\Launcher\\\\py.exe\" -m venv \"$scratch\\\\shotenv\"; & \"$scratch\\\\shotenv\\\\Scripts\\\\pip.exe\" install -q playwright 2>&1 | Select-Object -Last 3; & \"$scratch\\\\shotenv\\\\Scripts\\\\python.exe\" -m playwright install chromium 2>&1 | Select-Object -Last 5)",
+      "Bash(/c/Users/bsong/AppData/Local/Temp/claude/c--Users-bsong-Documents-1-github-a-dashboard-plotly-crossfilter/59ebbd42-e338-49b6-9081-79b0f00ddecd/scratchpad/shotenv/Scripts/python.exe /c/Users/bsong/AppData/Local/Temp/claude/c--Users-bsong-Documents-1-github-a-dashboard-plotly-crossfilter/59ebbd42-e338-49b6-9081-79b0f00ddecd/scratchpad/shoot.py)"
+    ]
+  }
+}
