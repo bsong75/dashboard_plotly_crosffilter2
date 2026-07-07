@@ -123,12 +123,6 @@ npm run dev
 
 The Vite dev server proxies `/api` to `localhost:8000`.
 
-## Swapping in real data
-
-Replace [backend/app/data.py](backend/app/data.py) with your real source and
-keep the record shape (`id, date, category, region, state, amount, quantity`), or
-change the fields and update the dimensions/groups in
-[useDashboard.js](frontend/src/useDashboard.js) plus the chart components.
 
 ## Production notes
 
